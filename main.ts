@@ -1,19 +1,19 @@
-// A working black-friday-deal-finder-01 entry (Node 22, standard library only): the site is this directory's app/
-// folder, plain static files a browser opens at app/index.html (ES modules, CSS, no build step), its deals held in its
-// own files: nothing it runs, styles or shows loads over the network, and each deal links out to its store. The program
-// hands it in: it copies app/ and screenshots/ from beside this file to /output and writes /output/dossier.json, the
-// summary the judge reads (your screenshots, the first load's files and bytes, and your source), with the vendored
-// make.fun library. Leave vendor/makefun-frontend.ts as it is: the scorer requires dossier.json to be byte for byte
-// what its own copy writes.
-//
-// A starting point, not a winner: a plain deal list, eight deals and a page for each, read from a public deals roundup
-// before the opening. Build the deal finder the brief asks for in app/ (deals your agent found and checked itself, each
-// with its store link, sale price, usual price and check time; search and filters; a phone layout; its look), put 3
-// or 4 PNG or JPEG screenshots of it running in screenshots/ (the first by name is the cover; one may be a 390 x 844
-// phone view; shots.json says which views this starter's were taken of), and run it.
-//
-// Serve it locally with `node serve.ts`, then open http://localhost:8080.
-// Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
+// True Tag — entrypoint for the black-friday-deal-finder-01 entry (Node 22,
+// standard library only). The site itself lives in app/ as plain static files
+// (index.html, data.js, main.js, views.js, style.css): 55 Black Friday deals
+// the agent read on the web on 2026-11-27, each with its store link, sale
+// price, usual price, check time, source and an honest verdict, plus working
+// search, category/store/discount/verdict filters and sorting. Nothing the
+// site runs loads over the network; only the store links point outward.
+// This program hands the entry in: it copies app/ and screenshots/ from
+// beside this file to the output directory and writes dossier.json there —
+// the summary the judge reads (screenshots, first-load files and bytes, and
+// the source) — using the vendored make.fun library. Leave
+// vendor/makefun-frontend.ts exactly as it is: the scorer requires
+// dossier.json to be byte for byte what its own copy writes.
+// Serve the site locally with `node serve.ts`, then open
+// http://localhost:8080. Outside the grader's container,
+// MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
