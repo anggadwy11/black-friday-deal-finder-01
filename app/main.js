@@ -2,7 +2,7 @@
 // Routes: #/ (board), #/c/<Category> (board filtered), #/deal/<id> (detail).
 
 import { deals } from "./data.js";
-import { pct, statsBar, listView, detailView } from "./views.js";
+import { pct, statsBar, coverageLine, listView, detailView } from "./views.js";
 
 const $ = (id) => document.getElementById(id);
 const app = $("app");
@@ -16,7 +16,7 @@ const stores = [...new Set(deals.map((d) => d.store))].sort();
 // cross-store lines and tables.
 const siblingsOf = (d) => deals.filter((x) => x.title === d.title && x.id !== d.id);
 
-$("stats").innerHTML = statsBar(deals);
+$("stats").innerHTML = statsBar(deals) + coverageLine(deals);
 $("cat-chips").innerHTML = categories
   .map((c) => `<button class="chip${c === "All" ? " on" : ""}" data-cat="${c}">${c}</button>`)
   .join("");

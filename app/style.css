@@ -85,6 +85,17 @@ main { max-width: 1280px; margin: 0 auto; padding: 10px 22px 26px; width: 100%; 
   margin: 8px 0 0; font-size: 13.5px; color: #3d3a34; flex: 1;
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
 }
+.coverage { grid-column: 1 / -1; margin: 2px 0 0; font-size: 13px; color: #3d3a34; line-height: 1.55; }
+.fresh {
+  margin: 14px 0 0; padding: 10px 12px; border-left: 4px solid #1c7a3d;
+  background: #eef7f0; font-size: 14px; color: #23402c;
+}
+.srcbox {
+  border: 1px solid #d8d2c4; border-left: 4px solid #b3541e; background: #fbf8f1;
+  padding: 12px 14px; font-size: 14px; color: #3d3a34;
+}
+.srcbox p { margin: 4px 0; overflow-wrap: anywhere; }
+.srcbox .quote { font-style: italic; }
 .card-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 11px; }
 .go {
   background: #141210; color: #ffc53d !important; font-weight: 800; text-decoration: none;

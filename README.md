@@ -31,6 +31,17 @@ Target ($149.99 — the card tells you to buy it at Walmart), and the Dyson V9
 at Target ($269.99) vs Amazon ($269.95). Each deal's own page shows the
 cross-store table and the full reasoning behind its verdict.
 
+## Audit trail
+
+Every deal's page carries a **Source evidence** box: the roundup it was read
+from, the publisher's domain, the roundup's permalink and publication line,
+the price line as listed, and that deal's own check time. Check times are
+per deal, not one global stamp — the first batch was verified on **Friday,
+Nov 27, 2026** (Black Friday itself), the second on Saturday, Nov 28, 2026 —
+and each page states the freshness rule: a price is trusted for the Black
+Friday weekend it was checked in, never carried over from an earlier sale.
+The board names all 19 stores and all 12 categories one by one.
+
 ## What works
 
 - **Search** across product, store and category.

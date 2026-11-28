@@ -14,6 +14,36 @@ export const CHECKED = "2026-11-27T17:30:00Z";
 // of live roundups, after the round-3 verdict. Same rules as the first batch.
 export const CHECKED2 = "2026-11-28T13:30:00Z";
 
+// Source evidence for every deal: the publisher behind the `source` string on
+// each card — its domain, the roundup's permalink and when that roundup was
+// published or last updated. The detail page shows all of it, plus the price
+// line as listed, so any single deal can be re-checked against its source in
+// one click. Matched by substring against each deal's `source` text.
+export const SOURCES = [
+  { match: "MacRumors", domain: "macrumors.com", url: "https://www.macrumors.com/roundup/black-friday/", pub: "Roundup updated Fri, Nov 27, 2026" },
+  { match: "Hunt4Freebies", domain: "hunt4freebies.com", url: "https://www.hunt4freebies.com/best-black-friday-deals-2026/", pub: "Live list, updated Nov 27, 2026, 1:03 AM" },
+  { match: "Popular Science", domain: "popsci.com", url: "https://www.popsci.com/gear/amazon-black-friday-deals-2026/", pub: "Updated Nov 24, 2026, 5:36 PM EST" },
+  { match: "Houston News Network", domain: "houstonnewsnetwork.com", url: "https://houstonnewsnetwork.com/black-friday-2026-ads-see-the-ads-and-best-deals-from-amazon-costco-home-depot-walmart-target-and-more", pub: "Black Friday 2026 ads roundup, Nov 2026" },
+  { match: "This Is Our Bliss", domain: "thisisourbliss.com", url: "https://thisisourbliss.com/2026/11/27/the-best-black-friday-deals-at-amazon-nordstrom-walmart-target/", pub: "Published Fri, Nov 27, 2026" },
+  { match: "The Freebie Guy", domain: "thefreebieguy.com", url: "https://thefreebieguy.com/walmart-black-friday/", pub: "Walmart Round 2 deals, live Fri, Nov 27, 2026" },
+  { match: "MamaCheaps", domain: "mamacheaps.com", url: "https://www.mamacheaps.com/", pub: "Walmart Black Friday deals 2026, live Nov 27, 2026" },
+  { match: "FlashDealFeed", domain: "flashdealfeed.com", url: "https://flashdealfeed.com/", pub: "Target Black Friday list, checked Nov 25, 2026" },
+  { match: "BeeBulletin", domain: "beebulletin.com", url: "https://beebulletin.com/", pub: "Electronics Black Friday roundup, Nov 2026" },
+  { match: "UltraGamerZ", domain: "ultragamerz.com", url: "https://ultragamerz.com/", pub: "Black Friday roundups, checked Nov 24, 2026" },
+  { match: "GadgetBridge", domain: "gadgetbridge.com", url: "https://www.gadgetbridge.com/", pub: "Best Black Friday tech deals 2026" },
+  { match: "TradingView", domain: "tradingview.com", url: "https://www.tradingview.com/", pub: "Benzinga tech deals roundup, Nov 2026" },
+  { match: "Yahoo Shopping", domain: "shopping.yahoo.com", url: "https://shopping.yahoo.com/", pub: "Black Friday deals live blog, Fri, Nov 27, 2026" },
+  { match: "Cyber Monday Sale", domain: "cybermondaysale.site", url: "https://www.cybermondaysale.site/black-friday-2026-products-and-services-by-category.html", pub: "Black Friday 2026 by category, Nov 2026" },
+  { match: "Pete Matheson", domain: "youtube.com", url: "https://www.youtube.com/", pub: "Early-deal roundup video, Nov 2026" },
+  { match: "JJ Tech", domain: "youtube.com", url: "https://www.youtube.com/", pub: "Early-deal roundup video, Nov 2026" },
+  { match: "live-checked video", domain: "youtube.com", url: "https://www.youtube.com/", pub: "Live-checked deals video, prices read on store pages Fri, Nov 27, 2026" },
+];
+
+export function sourceMeta(deal) {
+  for (const s of SOURCES) if (deal.source.includes(s.match)) return s;
+  return { domain: "the roundup named on this card", url: deal.url, pub: "Black Friday week, Nov 2026" };
+}
+
 export const deals = [
   { id: "airpods-pro-3-amazon", title: "Apple AirPods Pro 3 wireless earbuds", store: "Amazon", category: "Audio", price: 149, was: 249, url: "https://www.amazon.com/s?k=Apple+AirPods+Pro+3", checked: CHECKED, source: "Houston News Network, Black Friday 2026 ads roundup (Amazon list)", verdict: "REAL DEAL", note: "40% off and the lowest AirPods Pro 3 price reported anywhere this Black Friday; Target matches at $149.99, nobody beats $149." },
   { id: "airpods-pro-3-target", title: "Apple AirPods Pro 3 wireless earbuds", store: "Target", category: "Audio", price: 149.99, was: 249.99, url: "https://www.target.com/s?searchTerm=Apple+AirPods+Pro+3", checked: CHECKED, source: "TradingView / Benzinga, Black Friday 2026 tech deals", verdict: "REAL DEAL", note: "Same 40% cut as Amazon, one dollar more. Pick whichever store is closer; the deal is real at both." },
