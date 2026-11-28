@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/black-friday-deal-finder-01/anggadwy11/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 [![reward](https://make.fun/badge/black-friday-deal-finder-01/anggadwy11/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
-True Tag is a static deal finder holding **55 Black Friday deals that were
+True Tag is a static deal finder holding **90 Black Friday deals that were
 actually read on the web on Friday 27 November 2026** — every card names its
 product, its store, a link to the product at that store, the sale price, the
 usual price, the time the price was checked (27 Nov 2026, 17:30 UTC) and the
@@ -35,7 +35,7 @@ cross-store table and the full reasoning behind its verdict.
 
 - **Search** across product, store and category.
 - **Filters** by category (Audio, TVs, Computers, Smart home, Kitchen,
-  Home, Gaming, Toys, Fashion), by store (9 sellers), by minimum discount
+  Home, Gaming, Toys, Fashion, Beauty, Sports, Tools), by store (19 sellers), by minimum discount
   (30% / 50% / 60% off) and by verdict.
 - **Sorting** by biggest % off, biggest $ saved, lowest or highest price.
 - A stats strip computed from the same data: deals checked, REAL DEAL

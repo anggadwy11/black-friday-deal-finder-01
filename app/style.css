@@ -81,7 +81,10 @@ main { max-width: 1280px; margin: 0 auto; padding: 10px 22px 26px; width: 100%; 
 .price .was { font-size: 16px; color: #8a8478; text-decoration: line-through; margin-left: 6px; }
 .save { margin: 1px 0 0; font-size: 14px; font-weight: 700; color: #0d6e2e; }
 .cross { margin: 7px 0 0; font-size: 13.5px; background: #f4f1ea; border-left: 4px solid #ffc53d; padding: 5px 8px; font-weight: 600; }
-.note { margin: 8px 0 0; font-size: 14px; color: #3d3a34; flex: 1; }
+.note {
+  margin: 8px 0 0; font-size: 13.5px; color: #3d3a34; flex: 1;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
 .card-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 11px; }
 .go {
   background: #141210; color: #ffc53d !important; font-weight: 800; text-decoration: none;
