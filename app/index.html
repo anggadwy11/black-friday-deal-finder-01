@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>True Tag — Real Black Friday Deal Finder</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark">TRUE&nbsp;TAG</span>
+    <span class="brand-sub">Real Black Friday Deal Finder</span>
+  </a>
+  <div class="top-meta">
+    <span id="checked-stamp">Prices checked Fri 27 Nov 2026, 17:30 UTC</span>
+    <span class="top-note">Every price read on the web from the source named on its card. No placeholders, no invented deals.</span>
+  </div>
+</header>
+
+<section class="stats" id="stats"></section>
+
+<section class="controls" aria-label="Search and filters">
+  <input id="q" type="search" placeholder="Search deals — try “Dyson”, “LEGO”, “OLED”…" aria-label="Search deals">
+  <div class="chips" id="cat-chips" role="group" aria-label="Category"></div>
+  <div class="selects">
+    <label>Store
+      <select id="store-sel" aria-label="Store"></select>
+    </label>
+    <label>Discount at least
+      <select id="disc-sel" aria-label="Minimum discount">
+        <option value="0">Any discount</option>
+        <option value="30">30% off or more</option>
+        <option value="50">50% off or more</option>
+        <option value="60">60% off or more</option>
+      </select>
+    </label>
+    <label>Verdict
+      <select id="verdict-sel" aria-label="Verdict">
+        <option value="">All verdicts</option>
+        <option>REAL DEAL</option>
+        <option>STRONG</option>
+        <option>ROUTINE</option>
+        <option>THIN</option>
+      </select>
+    </label>
+    <label>Sort
+      <select id="sort-sel" aria-label="Sort">
+        <option value="disc">Biggest % off</option>
+        <option value="save">Biggest $ saved</option>
+        <option value="low">Lowest price</option>
+        <option value="high">Highest price</option>
+      </select>
+    </label>
+  </div>
+</section>
+
+<main id="app"></main>
+
+<footer class="foot">
+  <p><strong>How True Tag judges a deal.</strong> REAL DEAL — half price or better, or a reported all-time low. STRONG — 30–49% off. ROUTINE — 15–29% off, a real cut of the kind the product sees often. THIN — under 15%: the sale label is doing the work. Each card names the source its price was read from and when; follow the store link to confirm the live price before you buy — Black Friday prices move.</p>
+  <p>True Tag is an original deal finder built for Black Friday weekend 2026. Store names name the sellers; all deal text and verdicts are our own.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
